@@ -7,7 +7,6 @@
 namespace cache_experiments {
 
 Trace make_warmup(std::size_t capacity) {
-    // The first C requests fill the cache. The extra auxiliary page is C + 1.
     Trace trace(capacity + 1);
     std::iota(trace.begin(), trace.end(), hot_first);
     trace.reserve(trace.size() + warmup_hot_passes * hot_set_pages);
@@ -63,4 +62,4 @@ Trace make_mixed_trace(std::size_t capacity, std::size_t block_length) {
     return trace;
 }
 
-}  // namespace cache_experiments
+}

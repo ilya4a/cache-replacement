@@ -25,4 +25,4 @@ struct TwoQConfig {
     std::size_t history_capacity;
 };
 
-}  // namespace bufcache
+}

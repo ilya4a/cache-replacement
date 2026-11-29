@@ -64,7 +64,7 @@ Metrics measure(const RunConfig& config, bufcache::BufferCache& cache,
     return metrics;
 }
 
-}  // namespace
+}
 
 const char* name(Scenario scenario) noexcept {
     return scenario == Scenario::single_scan ? "single_scan" : "mixed";
@@ -84,4 +84,4 @@ Metrics run(const RunConfig& config, const Trace& warmup, const Trace& measured)
     return measure(config, cache, warmup, measured);
 }
 
-}  // namespace cache_experiments
+}

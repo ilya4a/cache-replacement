@@ -29,4 +29,4 @@ void LruPolicy::clear() noexcept {
     pages_.clear();
 }
 
-}  // namespace bufcache::detail
+}

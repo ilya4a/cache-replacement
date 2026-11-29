@@ -1,5 +1,3 @@
-"""Validate existing results and regenerate the LaTeX section and its figures."""
-
 import csv
 import sys
 from pathlib import Path
@@ -31,16 +29,16 @@ def plot_series(series, hot_size, directory):
             if not single:
                 lru = [float(rate * 100) for rate in lru]
                 twoq = [float(rate * 100) for rate in twoq]
-            ax.plot(blocks, lru, "o-", label="LRU", color="#15616d",
+            ax.plot(blocks, lru, "o-", label="LRU", color="#202020",
                     markersize=4.5, linewidth=1.6, zorder=2)
-            ax.plot(blocks, twoq, "s--", label="2Q", color="#a94219",
+            ax.plot(blocks, twoq, "s--", label="2Q", color="#555555",
                     markerfacecolor="none", markersize=6, linewidth=1.4, zorder=3)
-            ax.set_title(f"Ёмкость {capacity} стр.", pad=8)
+            ax.set_title(f"C = {capacity}", pad=8)
             ax.set_xticks(sorted({blocks[0], blocks[-1]} |
                                  {tick for tick in (capacity, 2 * capacity)
                                   if blocks[0] < tick < blocks[-1]}))
             ax.tick_params(length=3, pad=3)
-            ax.grid(axis="y", color="#d9dfe1", linewidth=.65)
+            ax.grid(axis="y", color="#dddddd", linewidth=.65)
             ax.set_axisbelow(True)
             if single:
                 ax.set_ylim(-.75, hot_size + .9)

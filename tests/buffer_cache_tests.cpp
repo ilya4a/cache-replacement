@@ -121,7 +121,7 @@ void check_two_q() {
     replay(zero, {{0, miss}, {0, hit}, {1, miss}, {2, miss, 0}});
 }
 
-}  // namespace
+}
 
 void check_buffer_cache() {
     check_invalid_configurations();

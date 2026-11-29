@@ -95,7 +95,7 @@ void check_metrics() {
     check(csv.str() == expected, "unexpected CSV schema, values, or empty fields");
 }
 
-}  // namespace
+}
 
 void check_experiment_code() {
     check_traces();

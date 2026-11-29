@@ -35,7 +35,7 @@ auto result = twoq.access(1);
 
 ## Структура проекта
 
-
+\`\`\`text
 include/bufcache/   — публичные заголовки
 src/                — реализация, политики в src/policies/
 tests/              — тесты (CTest)
@@ -91,4 +91,3 @@ xelatex main.tex   # дважды — для оглавления и ссыло�
 - Метрики: `hits`, `misses`, `hit_rate`, `hot_hit_rate`, `retained_hot_pages` и др. — в `results/metrics.csv`; параметры прогонов — в `results/metadata.json`.
 
 Пример (C=40): после сканирования 160 страниц LRU сохраняет 0 страниц группы, 2Q — все 20; в `mixed` при B≥C LRU теряет группу, а 2Q удерживает её в `Am`.
-```

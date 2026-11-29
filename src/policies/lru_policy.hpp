@@ -19,4 +19,4 @@ private:
     IndexedQueue pages_;
 };
 
-}  // namespace bufcache::detail
+}

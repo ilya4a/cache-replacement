@@ -14,4 +14,4 @@ public:
     virtual void clear() noexcept = 0;
 };
 
-}  // namespace bufcache::detail
+}

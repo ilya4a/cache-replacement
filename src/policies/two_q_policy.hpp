@@ -19,9 +19,9 @@ private:
 
     std::size_t capacity_;
     TwoQConfig config_;
-    IndexedQueue a1in_;   // Resident FIFO
-    IndexedQueue am_;     // Resident LRU
-    IndexedQueue a1out_;  // FIFO history of A1in evictions
+    IndexedQueue a1in_;
+    IndexedQueue am_;
+    IndexedQueue a1out_;
 };
 
-}  // namespace bufcache::detail
+}

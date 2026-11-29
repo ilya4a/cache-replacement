@@ -1,5 +1,3 @@
-"""Read and validate the experiment's version 1 CSV and metadata."""
-
 import csv
 import json
 from dataclasses import dataclass

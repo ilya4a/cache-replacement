@@ -14,8 +14,6 @@ AccessResult TwoQPolicy::access(PageId id) {
     auto& destination = from_history ? am_ : a1in_;
     auto* victim_queue = choose_eviction_queue(from_history);
 
-    // Stage the insertions before erasing existing entries so allocation failure
-    // leaves the resident pages, their order, and the history intact.
     destination.push_back(id);
     if (victim_queue == &a1in_) {
         try {
@@ -26,7 +24,6 @@ AccessResult TwoQPolicy::access(PageId id) {
         }
     }
 
-    // A page returning from history frees its history slot before FIFO trimming.
     if (from_history) {
         a1out_.erase(id);
     }
@@ -68,4 +65,4 @@ IndexedQueue* TwoQPolicy::choose_eviction_queue(bool from_history) noexcept {
     return &am_;
 }
 
-}  // namespace bufcache::detail
+}

@@ -146,7 +146,7 @@ void write_file(const std::filesystem::path& path, Writer writer) {
     }
 }
 
-}  // namespace
+}
 
 void write_metrics(std::ostream& out, const std::vector<Metrics>& rows) {
     out.imbue(std::locale::classic());
@@ -187,4 +187,4 @@ void write_results(const std::filesystem::path& directory, const std::vector<Met
     write_file(directory / "metadata.json", write_metadata);
 }
 
-}  // namespace cache_experiments
+}

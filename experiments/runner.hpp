@@ -30,4 +30,4 @@ const char* name(Scenario scenario) noexcept;
 const char* name(Policy policy) noexcept;
 Metrics run(const RunConfig& config, const Trace& warmup, const Trace& measured);
 
-}  // namespace cache_experiments
+}

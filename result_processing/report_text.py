@@ -1,5 +1,3 @@
-"""Render the report template using measurements and exact comparisons."""
-
 from fractions import Fraction
 from string import Template
 

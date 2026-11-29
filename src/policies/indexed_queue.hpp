@@ -8,7 +8,6 @@
 
 namespace bufcache::detail {
 
-// Entries are ordered oldest to newest. The index points into this queue's list.
 class IndexedQueue {
 public:
     IndexedQueue() = default;
@@ -73,4 +72,4 @@ private:
     std::unordered_map<PageId, List::iterator> index_;
 };
 
-}  // namespace bufcache::detail
+}

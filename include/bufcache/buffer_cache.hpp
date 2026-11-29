@@ -30,4 +30,4 @@ private:
     std::unique_ptr<detail::ReplacementPolicy> policy_;
 };
 
-}  // namespace bufcache
+}

@@ -53,4 +53,4 @@ void BufferCache::clear() noexcept {
     policy_->clear();
 }
 
-}  // namespace bufcache
+}

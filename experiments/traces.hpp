@@ -36,4 +36,4 @@ std::array<std::size_t, 5> mixed_block_lengths(std::size_t capacity);
 Trace make_single_scan(std::size_t length);
 Trace make_mixed_trace(std::size_t capacity, std::size_t block_length);
 
-}  // namespace cache_experiments
+}

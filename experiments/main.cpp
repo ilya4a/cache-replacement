@@ -32,7 +32,7 @@ std::vector<Metrics> collect_metrics() {
     return rows;
 }
 
-}  // namespace
+}
 
 int main(int argc, char* argv[]) {
     if (argc != 2) {
