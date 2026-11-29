@@ -1,0 +1,28 @@
+% Сборка: xelatex main.tex (дважды для оглавления и ссылок).
+\documentclass[14pt,a4paper]{extarticle}
+\usepackage{fontspec}
+\IfFontExistsTF{Times New Roman}{\setmainfont{Times New Roman}}{\setmainfont{Liberation Serif}}
+\usepackage{babel}
+\babelprovide[main,import]{russian}
+\usepackage[left=2.5cm,right=2.5cm,top=2cm,bottom=2cm]{geometry}
+\usepackage{amsmath,graphicx,caption,tabularx}
+\DeclareCaptionLabelSeparator{gostdash}{\nobreakspace---\space}
+\captionsetup{labelsep=gostdash,singlelinecheck=false,font={small,stretch=1}}
+\captionsetup[table]{name=Таблица,position=top,justification=raggedright}
+\captionsetup[figure]{name=Рисунок,position=bottom,justification=centering}
+\newcolumntype{Y}{>{\centering\arraybackslash}X}
+\graphicspath{{report/figures/}{figures/}}
+\newcommand{\op}[1]{\textnormal{#1}}
+\newcommand{\kw}[1]{\textbf{#1}}
+\setlength{\parindent}{1.25cm}
+\setlength{\emergencystretch}{2em}
+\setcounter{tocdepth}{2}
+\renewcommand{\contentsname}{Содержание}
+\renewcommand{\refname}{Список литературы}
+\newcommand{\qin}{\ensuremath{A_{1\mathrm{in}}}}
+\newcommand{\qout}{\ensuremath{A_{1\mathrm{out}}}}
+\newcommand{\qm}{\ensuremath{A_m}}
+\begin{document}
+\input{title}
+
+\end{document}
